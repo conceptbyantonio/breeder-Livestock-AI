@@ -1,0 +1,8 @@
+{
+  "name": "Breeder",
+  "description": "An AI-powered assistant for farmers to identify livestock breeds and get expert breeding advice for goats, cows, sheep, pigs, and more.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
